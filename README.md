@@ -86,12 +86,31 @@ Technology changes. The responsibility to use it ethically remains.
 
 ## Professional Background
 
-- U.S. Army Veteran
-- Enterprise IT Support and Technical Troubleshooting
-- Bachelor of Science in Information Management and Technology
-- Information Security Management Concentration
-- Syracuse University
+U.S. Army veteran and IT professional with hands-on experience
+supporting enterprise environments, troubleshooting complex
+technical issues, investigating security incidents, and safeguarding
+sensitive information.
 
+I bring an investigative mindset to technical problem-solving.
+I want to understand what failed, why it failed, what else may
+have been affected, and how to prevent it from happening again.
+
+My experience includes:
+
+- Enterprise IT support and endpoint management
+- Hardware, software, and network troubleshooting
+- Security incident investigation and escalation
+- Sensitive data protection and confidentiality
+- Technical documentation and process improvement
+- Risk identification and corrective action recommendations
+- Cross-functional communication and user support
+
+I value accountability, independent thinking, and the ability
+to communicate technical findings in terms people can understand.
+
+I'm comfortable taking ownership of a problem, asking difficult
+questions, and recognizing when the evidence calls for a
+different approach.
 ---
 
 ## Connect
